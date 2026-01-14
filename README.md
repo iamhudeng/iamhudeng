@@ -9,7 +9,7 @@
 
 ## 👋 Introduction
 Hi, I’m **iamhudeng** (a.k.a. *hudeng*)
-I'm a Science Highschool student living in **South Korea**.
+I'm a Student of KAIST(Korea Advanced Institute of Science and Technology) living in **South Korea**.
 
 I started github to make my own website!  
 I love Minecraft (especially Bedrock Edition), so I'm currently learing about '3D modeling'.
