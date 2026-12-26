@@ -8,7 +8,7 @@
 ---
 
 ## 👋 Introduction
-Hi, I’m **iamhudeng** (a.k.a. *hudeng*)
+Hi, I’m **iamhudeng**.
 I'm a student of KAIST(Korea Advanced Institute of Science and Technology) living in **South Korea**.
 
 I started github to make my own website!  
